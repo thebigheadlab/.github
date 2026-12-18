@@ -1,5 +1,7 @@
 [![thebigheadlab — Small tools, built with a big head.](https://raw.githubusercontent.com/thebigheadlab/.github/main/profile/banner.svg)](https://thebighead.dev/)
 
-Bighead Lab is an independent software workshop. We build small tools for the parts of everyday work that still take too many steps.
+I’m [Apurva](https://github.com/apurvasaraiya). Bighead Lab is where I tinker with the tools I use every day.
 
-[Visit the workshop](https://thebighead.dev/) · [Tell us about a repetitive task](https://thebighead.dev/#contact)
+Sometimes that starts with a question as small as “Where did that notification go?” That one turned into a little bell I can click to see what I missed.
+
+[thebighead.dev](https://thebighead.dev/) · [Meet Comet](https://github.com/thebighead-bot)
